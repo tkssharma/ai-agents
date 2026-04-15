@@ -1,0 +1,19 @@
+{
+  "name": "@ai-demos/openai-chat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@ai-demos/shared": "workspace:*",
+    "openai": "^4.47.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.10.0",
+    "typescript": "^5.4.5"
+  }
+}
